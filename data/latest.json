@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T04:56:58+00:00",
- "report_date": "2026-11-26",
+ "generated_at": "2026-11-27T04:56:36+00:00",
+ "report_date": "2026-11-27",
  "indices": [
   {
    "symbol": "^GSPC",
@@ -29,8 +29,8 @@
   {
    "symbol": "^DJI",
    "name": "道瓊工業",
-   "close": 50182.9,
-   "chg": 164.2,
+   "close": 50182.95,
+   "chg": 164.25,
    "chg_pct": 0.33,
    "w1": 50198.17,
    "w1_pct": -0.03,
@@ -52,9 +52,9 @@
   }
  ],
  "vix": {
-  "close": 28.29,
-  "chg_pct": 7.32,
-  "note": "較前一交易日 26.36 上升約 7.3%"
+  "close": 26.8,
+  "chg_pct": -5.27,
+  "note": "較前一交易日 28.29 下降約 5.3%"
  },
  "yields": [
   {
@@ -111,33 +111,33 @@
    "symbol": "CL=F",
    "name": "WTI 原油（期貨結算）",
    "unit": "美元/桶",
-   "value": 84.4,
-   "chg_pct": 2.86,
-   "asof": "2026-11-25"
+   "value": 85.76,
+   "chg_pct": 2.49,
+   "asof": "2026-11-26"
   },
   {
    "symbol": "BZ=F",
    "name": "Brent 原油（期貨結算）",
    "unit": "美元/桶",
-   "value": 91.16,
-   "chg_pct": -0.26,
-   "asof": "2026-11-25"
+   "value": 92.26,
+   "chg_pct": -2.48,
+   "asof": "2026-11-26"
   },
   {
    "symbol": "GC=F",
    "name": "黃金（期貨）",
    "unit": "美元/盎司",
-   "value": 3626.5,
-   "chg_pct": 1.81,
-   "asof": "2026-11-25"
+   "value": 3663.4,
+   "chg_pct": 3.61,
+   "asof": "2026-11-26"
   },
   {
    "symbol": "DX-Y.NYB",
    "name": "美元指數 DXY",
    "unit": null,
-   "value": 103.8,
-   "chg_pct": -0.01,
-   "asof": "2026-11-25"
+   "value": 103.76,
+   "chg_pct": 0.08,
+   "asof": "2026-11-26"
   }
  ],
  "cpi": {
