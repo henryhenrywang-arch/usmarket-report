@@ -1,0 +1,186 @@
+{
+ "generated_at": "2026-12-03T22:03:54+00:00",
+ "report_date": "2026-12-03",
+ "indices": [
+  {
+   "symbol": "^GSPC",
+   "name": "S&P 500",
+   "close": 7405.98,
+   "chg": 4.72,
+   "chg_pct": 0.06,
+   "w1": 7182.78,
+   "w1_pct": 3.11,
+   "m1": 7568.92,
+   "m1_pct": -2.15,
+   "asof": "2026-12-03"
+  },
+  {
+   "symbol": "^IXIC",
+   "name": "Nasdaq 綜合",
+   "close": 24773.02,
+   "chg": 84.01,
+   "chg_pct": 0.34,
+   "w1": 23585.8,
+   "w1_pct": 5.03,
+   "m1": 25372.01,
+   "m1_pct": -2.36,
+   "asof": "2026-12-03"
+  },
+  {
+   "symbol": "^DJI",
+   "name": "道瓊工業",
+   "close": 51156.87,
+   "chg": -100.45,
+   "chg_pct": -0.2,
+   "w1": 50182.95,
+   "w1_pct": 1.94,
+   "m1": 51786.72,
+   "m1_pct": -1.22,
+   "asof": "2026-12-03"
+  },
+  {
+   "symbol": "^SOX",
+   "name": "費城半導體",
+   "close": 10002.29,
+   "chg": 375.49,
+   "chg_pct": 3.9,
+   "w1": 8774.86,
+   "w1_pct": 13.99,
+   "m1": 10600.4,
+   "m1_pct": -5.64,
+   "asof": "2026-12-03"
+  }
+ ],
+ "vix": {
+  "close": 18.46,
+  "chg_pct": 0.44,
+  "note": "較前一交易日 18.38 上升約 0.4%"
+ },
+ "yields": [
+  {
+   "tenor": "2年期",
+   "yield": 4.86,
+   "prior": 4.84,
+   "chg_bp": 2.0,
+   "w1": 4.63,
+   "w1_chg_bp": 23.0,
+   "m1": 4.56,
+   "m1_chg_bp": 30.0,
+   "asof": "2026-12-02"
+  },
+  {
+   "tenor": "5年期",
+   "yield": 4.91,
+   "prior": 4.89,
+   "chg_bp": 2.0,
+   "w1": 4.69,
+   "w1_chg_bp": 22.0,
+   "m1": 4.71,
+   "m1_chg_bp": 20.0,
+   "asof": "2026-12-02"
+  },
+  {
+   "tenor": "10年期",
+   "yield": 5.07,
+   "prior": 5.06,
+   "chg_bp": 1.0,
+   "w1": 4.91,
+   "w1_chg_bp": 16.0,
+   "m1": 4.94,
+   "m1_chg_bp": 13.0,
+   "asof": "2026-12-02"
+  },
+  {
+   "tenor": "30年期",
+   "yield": 5.42,
+   "prior": 5.41,
+   "chg_bp": 1.0,
+   "w1": 5.3,
+   "w1_chg_bp": 12.0,
+   "m1": 5.31,
+   "m1_chg_bp": 11.0,
+   "asof": "2026-12-02"
+  }
+ ],
+ "spreads": {
+  "2s10s": 21.0,
+  "30s10s": 35.0
+ },
+ "commodities": [
+  {
+   "symbol": "CL=F",
+   "name": "WTI 原油（期貨結算）",
+   "unit": "美元/桶",
+   "value": 84.33,
+   "chg_pct": -3.06,
+   "asof": "2026-12-03"
+  },
+  {
+   "symbol": "BZ=F",
+   "name": "Brent 原油（期貨結算）",
+   "unit": "美元/桶",
+   "value": 90.11,
+   "chg_pct": -5.48,
+   "asof": "2026-12-03"
+  },
+  {
+   "symbol": "GC=F",
+   "name": "黃金（期貨）",
+   "unit": "美元/盎司",
+   "value": 3759.0,
+   "chg_pct": 2.16,
+   "asof": "2026-12-03"
+  },
+  {
+   "symbol": "DX-Y.NYB",
+   "name": "美元指數 DXY",
+   "unit": null,
+   "value": 105.05,
+   "chg_pct": 0.2,
+   "asof": "2026-12-03"
+  }
+ ],
+ "cpi": {
+  "period": "2026-10",
+  "yoy": 4.08,
+  "yoy_prev": 4.02,
+  "mom": 0.35,
+  "mom_prev": 0.65,
+  "core_yoy": 2.87,
+  "core_yoy_prev": 2.79,
+  "core_mom": 0.3,
+  "core_mom_prev": 0.33
+ },
+ "claims": {
+  "value_k": 181.0,
+  "prior_k": 191.0,
+  "week_of": "2026-11-28"
+ },
+ "fedwatch": null,
+ "calendar": [
+  {
+   "date": "2026-12-08",
+   "desc": "FOMC 會議日"
+  },
+  {
+   "date": "2026-12-08",
+   "desc": "FOMC 靜默期前後，官員談話減少"
+  }
+ ],
+ "sources": [
+  {
+   "label": "U.S. Treasury Daily Par Yield Curve",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+  },
+  {
+   "label": "FRED (CPI / claims / Fed target range)",
+   "url": "https://fred.stlouisfed.org/"
+  },
+  {
+   "label": "Yahoo Finance (指數、商品、期貨)",
+   "url": "https://finance.yahoo.com/"
+  }
+ ],
+ "disclaimer": "本報告為公開市場數據之彙整與觀察，不構成投資建議，不含買賣建議、配置比重或目標價。",
+ "commentary": {}
+}
