@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T22:03:54+00:00",
- "report_date": "2026-12-03",
+ "generated_at": "2026-12-04T11:30:08+00:00",
+ "report_date": "2026-12-04",
  "indices": [
   {
    "symbol": "^GSPC",
@@ -52,9 +52,9 @@
   }
  ],
  "vix": {
-  "close": 18.46,
-  "chg_pct": 0.44,
-  "note": "較前一交易日 18.38 上升約 0.4%"
+  "close": 20.23,
+  "chg_pct": 9.59,
+  "note": "較前一交易日 18.46 上升約 9.6%"
  },
  "yields": [
   {
@@ -111,33 +111,33 @@
    "symbol": "CL=F",
    "name": "WTI 原油（期貨結算）",
    "unit": "美元/桶",
-   "value": 84.33,
-   "chg_pct": -3.06,
-   "asof": "2026-12-03"
+   "value": 82.79,
+   "chg_pct": -1.86,
+   "asof": "2026-12-04"
   },
   {
    "symbol": "BZ=F",
    "name": "Brent 原油（期貨結算）",
    "unit": "美元/桶",
-   "value": 90.11,
-   "chg_pct": -5.48,
-   "asof": "2026-12-03"
+   "value": 91.09,
+   "chg_pct": -1.99,
+   "asof": "2026-12-04"
   },
   {
    "symbol": "GC=F",
    "name": "黃金（期貨）",
    "unit": "美元/盎司",
-   "value": 3759.0,
-   "chg_pct": 2.16,
-   "asof": "2026-12-03"
+   "value": 3673.8,
+   "chg_pct": -2.57,
+   "asof": "2026-12-04"
   },
   {
    "symbol": "DX-Y.NYB",
    "name": "美元指數 DXY",
    "unit": null,
-   "value": 105.05,
-   "chg_pct": 0.2,
-   "asof": "2026-12-03"
+   "value": 105.27,
+   "chg_pct": 0.22,
+   "asof": "2026-12-04"
   }
  ],
  "cpi": {
