@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T03:44:32+00:00",
- "report_date": "2027-01-01",
+ "generated_at": "2027-01-02T03:21:02+00:00",
+ "report_date": "2027-01-02",
  "indices": [
   {
    "symbol": "^GSPC",
@@ -111,8 +111,8 @@
    "symbol": "DX-Y.NYB",
    "name": "美元指數 DXY",
    "unit": null,
-   "value": 107.45,
-   "chg_pct": 0.42,
+   "value": 107.44,
+   "chg_pct": 0.41,
    "asof": "2026-12-31"
   }
  ],
